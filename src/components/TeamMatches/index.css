@@ -1,0 +1,57 @@
+/* Write your CSS here */
+.red {
+  background-color: #d91c1f;
+}
+
+.pink {
+  background-color: #da237b;
+}
+
+.blue {
+  background-color: #13418b;
+}
+
+.yellow {
+  background-color: #f7db00;
+}
+
+.light-blue {
+  background-color: #5755a7;
+}
+
+.dark {
+  background-color: #ffffff33;
+}
+
+.purple {
+  background-color: #1e293b;
+}
+
+.dark-red {
+  background-color: #a4261d;
+}
+
+.team-match-container {
+  display: flex;
+  flex-direction: column;
+  padding: 50px 30px 30px 30px;
+}
+
+.team-banner {
+  height: 400px;
+}
+
+.latest-matches {
+  color: #fff;
+}
+
+.match-card-container {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  gap: 50px;
+  margin-top: 50px;
+}

@@ -1,0 +1,13 @@
+/* Write your CSS here */
+.nf-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.nf-heading {
+  color: #fff;
+  font-size: 60px;
+}

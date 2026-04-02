@@ -1,0 +1,22 @@
+/* Write your CSS here */
+.teams-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  background-color: #ffffff36;
+  width: 500px;
+  height: 200px;
+  text-decoration: none;
+}
+
+.team-img {
+  width: 160px;
+  height: 160px;
+}
+
+.team-name {
+  color: #fff;
+  flex-grow: 1;
+  margin-left: 16px;
+}
